@@ -8,3 +8,5 @@ Vajadusel saame kokku teisipäeviti, muidu töötame kodust.
 
 ###  Esialgne tööjaotus on esitatud issue-dena.
 
+[Projektiplaani esitlus](https://docs.google.com/presentation/d/1nDqNfHlosZv0LACzWGRACqafGEwaAQ43-an5hEXNixo/edit?usp=sharing)
+
