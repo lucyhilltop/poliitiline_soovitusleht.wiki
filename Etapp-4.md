@@ -6,7 +6,7 @@
 * AJAX
 
 
-* ## Juba on tegemises või on planeeritud kindlalt: 
+* ## Planeeritud: 
 * autentimine
 
 * Meldimise järel näidatakse soovitud lehte
