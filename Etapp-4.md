@@ -1,7 +1,7 @@
 ## Hetkel tehtud:  
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine
-* Agregeeritud andmete esitamine - kohekohe tuleb
+* Agregeeritud andmete esitamine
 * Javascriptiga lehe muutmine
 * AJAX
 
