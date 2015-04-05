@@ -9,7 +9,3 @@
 * Meldimise järel näidatakse soovitud lehte                  
 * Ainult meldinutele kättesaadev                             (Meldimise stuff on nähtav "kutse" lehel)
 
-
-* ## Planeeritud: 
-
-* js edasi-tagasi nuppude tugi oleks vaja lisada
