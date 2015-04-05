@@ -4,13 +4,12 @@
 * Agregeeritud andmete esitamine
 * Javascriptiga lehe muutmine
 * AJAX
+* autentimine
+
+* Meldimise järel näidatakse soovitud lehte                  
+* Ainult meldinutele kättesaadev                             (Meldimise stuff on nähtav "kutse" lehel)
 
 
 * ## Planeeritud: 
-* autentimine
-
-* Meldimise järel näidatakse soovitud lehte
-* Ainult meldinutele kättesaadev
- * Meldimise jama on vaja kindlasti  "k lisamine" ja "minu k" lehtedele - 
 
 * js edasi-tagasi nuppude tugi oleks vaja lisada
