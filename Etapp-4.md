@@ -4,8 +4,8 @@
 * Agregeeritud andmete esitamine
 * Javascriptiga lehe muutmine
 * AJAX
-* autentimine
+* Autentimine
 
 * Meldimise järel näidatakse soovitud lehte                  
-* Ainult meldinutele kättesaadev                             (Meldimise stuff on nähtav "kutse" lehel)
+* Ainult meldinutele kättesaadav funktsionaalsus                   (Meldimise stuff on nähtav "kutse" lehel)
 
