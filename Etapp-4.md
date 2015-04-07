@@ -1,4 +1,4 @@
-## Hetkel tehtud:  
+## Saime tehtud:  
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine
 * Agregeeritud andmete esitamine
