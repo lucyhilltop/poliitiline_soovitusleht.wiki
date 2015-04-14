@@ -11,3 +11,4 @@
 * Automaattestid
 
 ## Saime tehtud:  
+* Kutse on tehtud facebook send nupuga.
