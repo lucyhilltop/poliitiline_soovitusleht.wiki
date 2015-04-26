@@ -12,3 +12,7 @@
 
 ## Saime tehtud:  
 * Kutse on tehtud facebook send nupuga.
+* Ajax viidetega on alustatud (töötavat scripti pole, mis hashi järgi paremat poolt reloadiks)
+* HTML ja CSS said korralikuks tehtud
+* Sisu ja loogika eraldatust sai ka tehtud
+* Päringud on optimeeritud
