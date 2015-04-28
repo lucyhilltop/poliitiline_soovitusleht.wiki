@@ -1,3 +1,3 @@
 ![](http://s27.postimg.org/vhe82717n/telo.jpg)
 ![](http://s21.postimg.org/5lmeaaclz/arvuti.jpg)
-Pärast CSSi vähendamist paranes mobiilse versiooni reiting 1 võrra. Kuna arvame, et meie numbrid on suhteliselt kõrged, siis rohkem me optimeerimisi ei teinud.
+Pärast CSSi vähendamist paranes mobiilse versiooni reiting 1 võrra. Kuna arvame, et meie numbrid on suhteliselt kõrged, siis rohkem me optimeerimisi ei teinud. Samuti ei kasutanud Inline meetodeid, sest see teeb HTML koodi "raskemaks" ja koodi raskemini loetavaks. Ilma Inline meetodita on kood puhtam ja funktsioonid paremini eraldatud.
