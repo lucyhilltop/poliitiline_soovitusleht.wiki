@@ -1,1 +1,1 @@
-Tulekul
+![Mälu kasutus](http://s13.postimg.org/x5q6vpvvr/pilt4.jpg)Tulekul
